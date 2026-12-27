@@ -1,0 +1,4 @@
+/CODEOWNERS @h1-scyoon
+/docs/** @h1-scyoon
+/protected.txt @h1-scyoon
+/rules.txt @h1-scyoon
